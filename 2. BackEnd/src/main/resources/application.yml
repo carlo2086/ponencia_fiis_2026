@@ -1,0 +1,44 @@
+spring:
+  application:
+    name: inscripciones-fiis
+  config:
+    # Variables locales de .env (si existe); en otros entornos vienen del sistema.
+    import: optional:file:.env[.properties]
+  datasource:
+    url: ${DB_URL}
+    username: ${DB_USER}
+    password: ${DB_PASSWORD}           # nunca en el repositorio
+  flyway:
+    enabled: true
+    placeholders:
+      admin_usuario: ${ADMIN_INICIAL_USUARIO}
+      admin_hash: ${ADMIN_INICIAL_HASH}
+  jackson:
+    deserialization:
+      fail-on-unknown-properties: false
+server:
+  servlet:
+    session:
+      timeout: ${SESION_TIEMPO_INACTIVIDAD:30m}
+      cookie:
+        http-only: true
+        secure: ${SESION_COOKIE_SECURE:true}
+        same-site: lax
+  error:
+    include-message: never
+    include-stacktrace: never
+    include-binding-errors: never
+app:
+  cors-origins: ${APP_CORS_ORIGINS:http://localhost:5173}
+  seguridad:
+    intentos-maximos: 5
+    bloqueo-base-minutos: 1
+    bloqueo-maximo-minutos: 60
+logging:
+  level:
+    root: INFO                          # sin datos personales en logs
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info

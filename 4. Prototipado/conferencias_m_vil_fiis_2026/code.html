@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+
+<html lang="es"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_tab" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "inverse-surface": "#233144", "surface-container-low": "#eff4ff", "outline": "#747781", "surface-variant": "#d5e3fc", "on-secondary": "#ffffff", "on-error": "#ffffff", "primary-container": "#0f3876", "inverse-on-surface": "#eaf1ff", "on-surface-variant": "#434750", "error-container": "#ffdad6", "secondary-fixed": "#ffdcc3", "on-surface": "#0d1c2e", "surface-tint": "#3c5d9d", "on-error-container": "#93000a", "on-tertiary-fixed-variant": "#005320", "surface-container-highest": "#d5e3fc", "tertiary-container": "#004419", "secondary": "#904d00", "tertiary-fixed-dim": "#62df7d", "surface-container-high": "#dce9ff", "on-secondary-container": "#663500", "on-tertiary": "#ffffff", "outline-variant": "#c4c6d2", "on-secondary-fixed-variant": "#6e3900", "primary-fixed": "#d8e2ff", "surface-bright": "#f8f9ff", "surface": "#f8f9ff", "primary-fixed-dim": "#aec6ff", "primary": "#002353", "tertiary": "#002b0e", "on-primary-fixed-variant": "#214583", "background": "#f8f9ff", "on-primary-fixed": "#001a42", "on-tertiary-fixed": "#002109", "secondary-fixed-dim": "#ffb77d", "surface-container-lowest": "#ffffff", "on-primary": "#ffffff", "surface-container": "#e6eeff", "on-primary-container": "#84a4e8", "on-secondary-fixed": "#2f1500", "tertiary-fixed": "#7ffc97", "secondary-container": "#fe932c", "on-background": "#0d1c2e", "on-tertiary-container": "#3aba5e", "error": "#ba1a1a", "inverse-primary": "#aec6ff", "surface-dim": "#ccdbf3" }, "borderRadius": { "DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem" }, "spacing": { "space-lg": "1.5rem", "space-sm": "0.5rem", "space-md": "1rem", "gutter-sm": "1rem", "space-xs": "0.25rem", "space-xl": "2.5rem", "margin-sm": "1rem", "gutter": "1.5rem", "margin": "2rem" }, "fontFamily": { "label-md": ["Inter"], "headline-md": ["Plus Jakarta Sans"], "headline-lg": ["Plus Jakarta Sans"], "display-lg": ["Plus Jakarta Sans"], "label-sm": ["Inter"], "body-md": ["Inter"], "title-sm": ["Inter"], "body-sm": ["Inter"], "title-lg": ["Plus Jakarta Sans"], "display-lg-mobile": ["Plus Jakarta Sans"], "headline-lg-mobile": ["Plus Jakarta Sans"], "title-md": ["Inter"], "label-lg": ["Inter"], "headline-sm": ["Plus Jakarta Sans"], "body-lg": ["Inter"] }, "fontSize": { "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "600" }], "headline-md": ["24px", { "lineHeight": "32px", "fontWeight": "600" }], "headline-lg": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.015em", "fontWeight": "700" }], "display-lg": ["48px", { "lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700" }], "label-sm": ["11px", { "lineHeight": "14px", "letterSpacing": "0.04em", "fontWeight": "600" }], "body-md": ["14px", { "lineHeight": "22px", "fontWeight": "400" }], "title-sm": ["14px", { "lineHeight": "20px", "fontWeight": "600" }], "body-sm": ["12px", { "lineHeight": "18px", "fontWeight": "400" }], "title-lg": ["18px", { "lineHeight": "26px", "fontWeight": "600" }], "display-lg-mobile": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "700" }], "headline-lg-mobile": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "700" }], "title-md": ["16px", { "lineHeight": "24px", "fontWeight": "600" }], "label-lg": ["14px", { "lineHeight": "20px", "fontWeight": "500" }], "headline-sm": ["20px", { "lineHeight": "28px", "fontWeight": "600" }], "body-lg": ["16px", { "lineHeight": "26px", "fontWeight": "400" }] } } } };</script><style>@layer base{html,body{width:100vw;margin:0;padding:0;}body{overscroll-behavior:none;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head><body class="bg-surface font-body-md text-on-surface flex flex-col min-h-screen selection:bg-secondary-fixed"><header class="fixed top-0 w-full z-50 pt-safe bg-surface/80 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="h-14 px-gutter-sm flex items-center justify-between"><div class="flex items-center gap-space-sm min-w-0"><img alt="Logo FIIS 2026 UNAS" class="h-8 w-auto object-contain flex-shrink-0" src="https://lh3.googleusercontent.com/aida/ALJJyrADRlfN1GnEAlhLD6qmDRfPYTuWAdAV4KwzW2FPpTkzpptwXN4XPJ-xlvVgAzOqVFvEBpjTh1KvU7etmM8grqs81DMb36I9sOZcfB8Ucm-NdidqM733cUF2AUmjkDY0xvEjzX66az5yy7I1mtw9vN_2Fyx0pbIBbHP9GMR1Fw9Xv_wTtD3gldZiOzmZPk36T-m0qiimqNyQNLJDv0ae9d7LtCIZHZoMYfyAN3m5l1X8VQ"/><div class="flex flex-col min-w-0"><span class="font-label-sm text-label-sm text-secondary truncate tracking-wider uppercase">FIIS 2026 · UNAS</span><h1 class="font-title-sm text-title-sm text-primary truncate">Conferencias</h1></div></div><div class="flex items-center gap-space-xs flex-shrink-0"><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="flex-1 flex flex-col relative w-full pt-14 pb-20 bg-surface px-gutter-sm"><div class="flex flex-col w-full pb-6 space-y-4">
+<!-- Sub-header con contextualización del campus y fecha oficial -->
+<div class="flex items-center justify-between bg-surface-container-low px-4 py-3 rounded-xl shadow-sm">
+<div class="flex flex-col">
+<div class="flex items-center gap-1.5 text-secondary">
+<span class="material-symbols-outlined text-[16px]">calendar_month</span>
+<span class="font-label-sm text-label-sm uppercase tracking-wider">3-4 Dic 2026 · Tingo María</span>
+</div>
+<h2 class="font-headline-sm text-headline-sm text-primary">Conferencias FIIS</h2>
+</div>
+<div class="flex items-center gap-1 bg-surface-container px-2.5 py-1.5 rounded-full shadow-sm">
+<span class="w-2 h-2 rounded-full bg-secondary-container animate-pulse"></span>
+<span class="font-label-sm text-label-sm text-on-surface-variant font-semibold">En vivo</span>
+</div>
+</div>
+<!-- Barra de búsqueda táctil ergonómica para 1 sola mano -->
+<div class="sticky top-14 z-30 -mx-gutter-sm px-gutter-sm py-2 bg-surface/95 backdrop-blur-md">
+<div class="relative flex items-center">
+<span class="material-symbols-outlined absolute left-3.5 text-on-surface-variant text-[20px] pointer-events-none">search</span>
+<input aria-label="Buscar conferencias" class="w-full h-12 pl-10 pr-10 rounded-xl bg-surface-container-lowest text-on-surface font-body-md text-body-md shadow-sm placeholder:text-outline focus:outline-none transition-all" id="search-input" placeholder="Buscar ponente, tema o aula..." type="text"/>
+<button aria-label="Limpiar búsqueda" class="absolute right-2.5 h-8 w-8 flex items-center justify-center rounded-lg bg-surface-variant text-on-surface-variant active:scale-95 transition-transform opacity-0 pointer-events-none" id="btn-clear-search" type="button">
+<span class="material-symbols-outlined text-[18px]">close</span>
+</button>
+</div>
+<!-- Pestañas de filtrado por día rápidas -->
+<div class="flex items-center gap-2 mt-2.5 overflow-x-auto no-scrollbar py-0.5">
+<button class="filter-pill active-pill px-4 h-10 rounded-full font-label-md text-label-md bg-primary text-on-primary shadow-sm flex items-center justify-center flex-shrink-0 transition-colors" data-filter="all" type="button">
+        Todos (18)
+      </button>
+<button class="filter-pill px-4 h-10 rounded-full font-label-md text-label-md bg-surface-container text-on-surface hover:bg-surface-variant flex items-center justify-center flex-shrink-0 transition-colors" data-filter="jueves" type="button">
+        Jueves 3
+      </button>
+<button class="filter-pill px-4 h-10 rounded-full font-label-md text-label-md bg-surface-container text-on-surface hover:bg-surface-variant flex items-center justify-center flex-shrink-0 transition-colors" data-filter="viernes" type="button">
+        Viernes 4
+      </button>
+<button class="filter-pill px-3.5 h-10 rounded-full font-label-md text-label-md bg-surface-container text-on-surface hover:bg-surface-variant flex items-center gap-1.5 flex-shrink-0 transition-colors" data-filter="cupos" type="button">
+<span class="material-symbols-outlined text-[16px] text-secondary">local_fire_department</span>
+        Últimos cupos
+      </button>
+</div>
+</div>
+<!-- Contenedor dinámico de sesiones -->
+<div class="flex flex-col space-y-4" id="sessions-container">
+<!-- Sesión Destacada: Prof. Carlos A. Ríos Rivera -->
+<article class="session-card bg-surface-container-lowest rounded-xl p-4 shadow-sm flex flex-col space-y-3.5 relative overflow-hidden" data-keywords="carlos rios rivera inteligencia artificial multiagente software contabilidad unas" data-session-day="jueves">
+<!-- Indicador visual lateral sutil con acento secundario para Keynote -->
+<div class="absolute left-0 top-0 bottom-0 w-1.5 bg-secondary-container"></div>
+<!-- Badge de categoría & estado de aforo -->
+<div class="flex items-center justify-between pl-1">
+<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-secondary-fixed text-on-secondary-fixed-variant font-label-sm text-label-sm font-semibold tracking-wide uppercase">
+<span class="material-symbols-outlined text-[14px]">star</span>
+          Keynote Magistral
+        </span>
+<div class="flex items-center gap-1 text-on-tertiary-container bg-surface-container px-2 py-0.5 rounded-md">
+<span class="material-symbols-outlined text-[14px]">event_seat</span>
+<span class="font-label-sm text-label-sm font-semibold">42 cupos libres</span>
+</div>
+</div>
+<!-- Título de la conferencia -->
+<div class="pl-1">
+<h3 class="font-title-lg text-title-lg text-primary leading-tight">
+          El rol del ingeniero de software en la era de la inteligencia artificial: evolución, buenas prácticas y colaboración multiagente
+        </h3>
+</div>
+<!-- Ponente con fotografía editorial representativa -->
+<div class="flex items-center gap-3 bg-surface-container-low p-2.5 rounded-lg">
+<img class="w-12 h-12 rounded-full object-cover shadow-sm flex-shrink-0" data-alt="Retrato profesional de medio plano del profesor Carlos A. Ríos Rivera con traje formal y gafas en el auditorio académico de la UNAS, iluminación cálida y fondo sobrio universitario en azul institucional y madera." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCxO0Fa1ioKYDg_ul7u8sdLMFtpuNIEQBaIQr_GobY3j-W_ykxmSTSvr9hOnNwWG0IJqfeBlPuKabid8yWEv2sBU5uCNhRXuiSahHm15Njgsmt5_LTdPCqGibwjVRe_rgvfMFrkj76b4GHopbtYbHprRKj_5WiO-3NRuT7kHHRkg-tHS4-mBdkyRP1wpa1_04eYUNRcFY9OIy_c5cuTYzmrC0vEhltHsQcjA_NDUDns"/>
+<div class="flex flex-col min-w-0">
+<p class="font-title-sm text-title-sm text-on-surface truncate">Prof. Carlos A. Ríos Rivera</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant truncate">Especialista en IA &amp; Arquitectura Multiagente</p>
+</div>
+</div>
+<!-- Metadatos de Fecha, Horario y Lugar -->
+<div class="grid grid-cols-1 gap-2 pt-1 pl-1 text-on-surface-variant font-body-sm text-body-sm">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[18px] flex-shrink-0">schedule</span>
+<span>Jueves 3 de diciembre de 2026, de 10:15 a 11:15 a. m.</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary text-[18px] flex-shrink-0">location_on</span>
+<span class="font-medium text-on-surface">Auditorio de la Facultad de Contabilidad – UNAS</span>
+</div>
+</div>
+<!-- Acción principal ergonómica: Botón táctil altura 48px -->
+<div class="pt-1">
+<button class="w-full h-12 rounded-xl bg-primary text-on-primary font-title-sm text-title-sm flex items-center justify-center gap-2 shadow-md active:scale-[0.98] transition-all" onclick="toggleEnrollment(this, 'El rol del ingeniero de software en la era de la IA')" type="button">
+<span class="material-symbols-outlined text-[20px]">how_to_reg</span>
+<span>Inscribirme</span>
+</button>
+</div>
+</article>
+<!-- Sesión 2: Dra. Elena Morales Poma -->
+<article class="session-card bg-surface-container-lowest rounded-xl p-4 shadow-sm flex flex-col space-y-3.5 relative overflow-hidden" data-keywords="elena morales poma arquitectura microservicios cloud native agroindustrial central unas" data-session-day="jueves">
+<!-- Indicador visual primario para Research/Track -->
+<div class="absolute left-0 top-0 bottom-0 w-1.5 bg-primary-container"></div>
+<!-- Badge de categoría & estado de aforo -->
+<div class="flex items-center justify-between pl-1">
+<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-surface-variant text-primary font-label-sm text-label-sm font-semibold tracking-wide uppercase">
+<span class="material-symbols-outlined text-[14px]">memory</span>
+          Conferencia Aplicada
+        </span>
+<div class="flex items-center gap-1 text-on-tertiary-container bg-surface-container px-2 py-0.5 rounded-md">
+<span class="material-symbols-outlined text-[14px]">event_seat</span>
+<span class="font-label-sm text-label-sm font-semibold">18 cupos libres</span>
+</div>
+</div>
+<!-- Título de la conferencia -->
+<div class="pl-1">
+<h3 class="font-title-lg text-title-lg text-primary leading-tight">
+          Arquitectura de Microservicios y Cloud Native en el sector agroindustrial
+        </h3>
+</div>
+<!-- Ponente con fotografía editorial representativa -->
+<div class="flex items-center gap-3 bg-surface-container-low p-2.5 rounded-lg">
+<img class="w-12 h-12 rounded-full object-cover shadow-sm flex-shrink-0" data-alt="Retrato académico de la investigadora Dra. Elena Morales Poma con bata de investigación tecnológica en el laboratorio de cómputo UNAS, expresión confiada, iluminación natural suave." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBQUJHuVuU9Odv__ekEanRn26YFvVymH8T7ignN2geTP3RfME_LJrKKAnm7UjSRh0clNiKylbICKP72c8FJJEbj5IEURRkgJyDvsAKyfVxPpeUfZd4Y9myDaUB9XulcbwVEZzg-ixc3iCBHi_FJnsBhRosBWSi-DzTPTDPvtj1L0saF501Xu9voAUv22ZeDHpnZBolnMPis59PWFqKDS-gktLP-hwW15624RMdaudQu"/>
+<div class="flex flex-col min-w-0">
+<p class="font-title-sm text-title-sm text-on-surface truncate">Dra. Elena Morales Poma</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant truncate">Investigadora Cloud &amp; Sistemas Agropecuarios</p>
+</div>
+</div>
+<!-- Metadatos de Fecha, Horario y Lugar -->
+<div class="grid grid-cols-1 gap-2 pt-1 pl-1 text-on-surface-variant font-body-sm text-body-sm">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[18px] flex-shrink-0">schedule</span>
+<span>Jueves 3 de diciembre de 2026, 11:30 a. m.</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary text-[18px] flex-shrink-0">location_on</span>
+<span class="font-medium text-on-surface">Auditorio Central UNAS</span>
+</div>
+</div>
+<!-- Acción principal ergonómica: Botón táctil altura 48px -->
+<div class="pt-1">
+<button class="w-full h-12 rounded-xl bg-primary text-on-primary font-title-sm text-title-sm flex items-center justify-center gap-2 shadow-md active:scale-[0.98] transition-all" onclick="toggleEnrollment(this, 'Arquitectura de Microservicios y Cloud Native')" type="button">
+<span class="material-symbols-outlined text-[20px]">how_to_reg</span>
+<span>Inscribirme</span>
+</button>
+</div>
+</article>
+<!-- Tarjeta de vista previa adicional para Viernes 4 para ilustrar los filtros de navegación -->
+<article class="session-card bg-surface-container-lowest rounded-xl p-4 shadow-sm flex flex-col space-y-3.5 relative overflow-hidden" data-keywords="ciberseguridad infraestructuras criticas selva victor paredes taller viernes" data-session-day="viernes">
+<div class="absolute left-0 top-0 bottom-0 w-1.5 bg-primary-container"></div>
+<div class="flex items-center justify-between pl-1">
+<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-surface-variant text-primary font-label-sm text-label-sm font-semibold tracking-wide uppercase">
+<span class="material-symbols-outlined text-[14px]">shield</span>
+          Panel Especializado
+        </span>
+<div class="flex items-center gap-1 text-on-tertiary-container bg-surface-container px-2 py-0.5 rounded-md">
+<span class="material-symbols-outlined text-[14px]">event_seat</span>
+<span class="font-label-sm text-label-sm font-semibold">65 cupos libres</span>
+</div>
+</div>
+<div class="pl-1">
+<h3 class="font-title-lg text-title-lg text-primary leading-tight">
+          Ciberseguridad y Resiliencia en Redes de Telecomunicación Amazónicas
+        </h3>
+</div>
+<div class="flex items-center gap-3 bg-surface-container-low p-2.5 rounded-lg">
+<img class="w-12 h-12 rounded-full object-cover shadow-sm flex-shrink-0" data-alt="Fotografía de ponente ingeniero especialista en seguridad de redes en la selva con camisa azul y credencial del VIII Ciclo de Conferencias FIIS UNAS, iluminación de auditorio." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBE49lC2WSQE5nj-guu3fQDefMUDZwpXmq4XgJ-Z9y1YV-NMQf_oVfZrPSI-krDV7XfCRjtSM-dE0_AlgGIWJDBC1YusDWB4rOTGi4eihyvP-Azpv_tzTTcC8MlHowjmuwnxPxeGqGiNpM3HNXPfzTlR2V9a3ZSisICI8xSzlVFLLkl9-4fuekV44GGsNGTyucBpoXHzDBt5YU-zT85fUKJg2A4NCQ0KOjCusvrwe5-"/>
+<div class="flex flex-col min-w-0">
+<p class="font-title-sm text-title-sm text-on-surface truncate">Ing. Víctor Paredes Huamán</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant truncate">Consultor en Ciberdefensa Industrial</p>
+</div>
+</div>
+<div class="grid grid-cols-1 gap-2 pt-1 pl-1 text-on-surface-variant font-body-sm text-body-sm">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[18px] flex-shrink-0">schedule</span>
+<span>Viernes 4 de diciembre de 2026, 09:00 a. m.</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary text-[18px] flex-shrink-0">location_on</span>
+<span class="font-medium text-on-surface">Paraninfo Universitario UNAS</span>
+</div>
+</div>
+<div class="pt-1">
+<button class="w-full h-12 rounded-xl bg-primary text-on-primary font-title-sm text-title-sm flex items-center justify-center gap-2 shadow-md active:scale-[0.98] transition-all" onclick="toggleEnrollment(this, 'Ciberseguridad en Telecomunicaciones')" type="button">
+<span class="material-symbols-outlined text-[20px]">how_to_reg</span>
+<span>Inscribirme</span>
+</button>
+</div>
+</article>
+</div>
+<!-- Estado Alterno: Búsqueda sin resultados con micro-interacción de limpieza -->
+<div class="hidden bg-surface-container-lowest rounded-xl p-8 shadow-sm flex flex-col items-center justify-center text-center space-y-4 my-2" id="empty-state">
+<div class="w-16 h-16 rounded-full bg-surface-variant flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[32px]">manage_search</span>
+</div>
+<div class="space-y-1">
+<h4 class="font-headline-sm text-headline-sm text-primary">No encontramos coincidencias</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant max-w-[260px] mx-auto">
+        Verifica el nombre del ponente, sala o tema técnico escrito en el buscador.
+      </p>
+</div>
+<button class="h-12 px-6 rounded-xl bg-secondary-container text-on-primary font-title-sm text-title-sm shadow-md active:scale-95 transition-transform flex items-center justify-center gap-2" id="btn-empty-reset" type="button">
+<span class="material-symbols-outlined text-[20px]">restart_alt</span>
+<span>Limpiar búsqueda</span>
+</button>
+</div>
+<!-- Banner informativo flotante de asistencia rápida en campus -->
+<aside class="bg-surface-container p-3.5 rounded-xl flex items-center justify-between gap-3 shadow-sm">
+<div class="flex items-center gap-2.5 min-w-0">
+<div class="w-8 h-8 rounded-lg bg-primary-fixed flex items-center justify-center text-on-primary-fixed flex-shrink-0">
+<span class="material-symbols-outlined text-[18px]">badge</span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-label-md text-label-md text-primary font-semibold">¿Tienes dudas con tu DNI?</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant truncate">Acércate al módulo del Pabellón FIIS</span>
+</div>
+</div>
+<a class="font-label-md text-label-md text-secondary font-bold whitespace-nowrap active:underline" href="#mesa-ayuda">
+      Ayuda
+    </a>
+</aside>
+<!-- Notificación Toast Dinámica para feedback de inscripción con una mano -->
+<div class="fixed bottom-20 left-4 right-4 z-50 bg-inverse-surface text-inverse-on-surface p-3.5 rounded-xl shadow-xl flex items-center justify-between gap-3 translate-y-24 opacity-0 pointer-events-none transition-all duration-300" id="toast-notification">
+<div class="flex items-center gap-2.5 min-w-0">
+<span class="material-symbols-outlined text-tertiary-fixed text-[22px] flex-shrink-0">check_circle</span>
+<p class="font-body-sm text-body-sm truncate" id="toast-text">¡Inscripción confirmada con éxito!</p>
+</div>
+<button class="text-inverse-on-surface/80 hover:text-inverse-on-surface font-label-sm text-label-sm uppercase font-semibold flex-shrink-0" onclick="dismissToast()" type="button">
+      Listo
+    </button>
+</div>
+</div>
+<script>
+  (function initPublicConferencePortal() {
+    const searchInput = document.getElementById('search-input');
+    const clearBtn = document.getElementById('btn-clear-search');
+    const emptyResetBtn = document.getElementById('btn-empty-reset');
+    const emptyState = document.getElementById('empty-state');
+    const filterPills = document.querySelectorAll('.filter-pill');
+    const sessionCards = document.querySelectorAll('.session-card');
+    const toast = document.getElementById('toast-notification');
+    const toastText = document.getElementById('toast-text');
+    let toastTimeout = null;
+
+    let currentFilter = 'all';
+
+    function applyFilterAndSearch() {
+      const query = (searchInput.value || '').trim().toLowerCase();
+      let visibleCount = 0;
+
+      // Visibilidad botón limpiar
+      if (query.length > 0) {
+        clearBtn.classList.remove('opacity-0', 'pointer-events-none');
+      } else {
+        clearBtn.classList.add('opacity-0', 'pointer-events-none');
+      }
+
+      sessionCards.forEach(card => {
+        const day = card.getAttribute('data-session-day');
+        const keywords = card.getAttribute('data-keywords') || '';
+        const textContent = card.innerText.toLowerCase();
+
+        let matchesDay = false;
+        if (currentFilter === 'all' || currentFilter === 'cupos') {
+          matchesDay = true;
+        } else if (currentFilter === 'jueves' && day === 'jueves') {
+          matchesDay = true;
+        } else if (currentFilter === 'viernes' && day === 'viernes') {
+          matchesDay = true;
+        }
+
+        const matchesQuery = query === '' || keywords.includes(query) || textContent.includes(query);
+
+        if (matchesDay && matchesQuery) {
+          card.classList.remove('hidden');
+          visibleCount++;
+        } else {
+          card.classList.add('hidden');
+        }
+      });
+
+      if (visibleCount === 0) {
+        emptyState.classList.remove('hidden');
+      } else {
+        emptyState.classList.add('hidden');
+      }
+    }
+
+    // Input listener
+    searchInput.addEventListener('input', applyFilterAndSearch);
+
+    // Botones de limpiar búsqueda
+    function resetSearch() {
+      searchInput.value = '';
+      currentFilter = 'all';
+      filterPills.forEach(p => {
+        p.classList.remove('bg-primary', 'text-on-primary', 'active-pill');
+        p.classList.add('bg-surface-container', 'text-on-surface');
+      });
+      const allPill = document.querySelector('[data-filter="all"]');
+      if (allPill) {
+        allPill.classList.add('bg-primary', 'text-on-primary', 'active-pill');
+        allPill.classList.remove('bg-surface-container', 'text-on-surface');
+      }
+      applyFilterAndSearch();
+      searchInput.focus();
+    }
+
+    clearBtn.addEventListener('click', resetSearch);
+    emptyResetBtn.addEventListener('click', resetSearch);
+
+    // Pills de filtros por día
+    filterPills.forEach(pill => {
+      pill.addEventListener('click', () => {
+        filterPills.forEach(p => {
+          p.classList.remove('bg-primary', 'text-on-primary', 'active-pill');
+          p.classList.add('bg-surface-container', 'text-on-surface');
+        });
+        pill.classList.remove('bg-surface-container', 'text-on-surface');
+        pill.classList.add('bg-primary', 'text-on-primary', 'active-pill');
+
+        currentFilter = pill.getAttribute('data-filter');
+        applyFilterAndSearch();
+      });
+    });
+
+    // Delegación global para toggle de inscripción
+    window.toggleEnrollment = function(btn, sessionTitle) {
+      const isEnrolled = btn.getAttribute('data-enrolled') === 'true';
+
+      if (!isEnrolled) {
+        btn.setAttribute('data-enrolled', 'true');
+        btn.classList.remove('bg-primary', 'text-on-primary');
+        btn.classList.add('bg-surface-variant', 'text-primary');
+        btn.innerHTML = `
+          <span class="material-symbols-outlined text-[20px] text-tertiary-fixed-dim" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+          <span>Inscrito</span>
+        `;
+        showToast('¡Inscrito en: ' + sessionTitle.slice(0, 32) + '...!');
+      } else {
+        btn.removeAttribute('data-enrolled');
+        btn.classList.remove('bg-surface-variant', 'text-primary');
+        btn.classList.add('bg-primary', 'text-on-primary');
+        btn.innerHTML = `
+          <span class="material-symbols-outlined text-[20px]">how_to_reg</span>
+          <span>Inscribirme</span>
+        `;
+        showToast('Inscripción cancelada.');
+      }
+    };
+
+    function showToast(message) {
+      if (toastTimeout) clearTimeout(toastTimeout);
+      toastText.textContent = message;
+      toast.classList.remove('translate-y-24', 'opacity-0', 'pointer-events-none');
+      toast.classList.add('translate-y-0', 'opacity-100');
+
+      toastTimeout = setTimeout(() => {
+        dismissToast();
+      }, 3500);
+    }
+
+    window.dismissToast = function() {
+      toast.classList.add('translate-y-24', 'opacity-0', 'pointer-events-none');
+      toast.classList.remove('translate-y-0', 'opacity-100');
+    };
+  })();
+</script></main><nav class="fixed bottom-0 w-full z-50 pb-safe bg-surface/90 backdrop-blur-xl shadow-[0_-2px_12px_rgba(15,23,42,0.06)]" data-active-classes="text-primary font-bold"><div class="h-16 px-gutter-sm flex items-center justify-around"><a aria-current="page" class="flex flex-col items-center justify-center min-w-[72px] h-12 transition-colors text-primary font-bold" data-path="conferencias" href="#"><span class="material-symbols-outlined text-[24px]">event_seat</span><span class="font-label-sm text-label-sm mt-0.5">Conferencias</span></a><a class="flex flex-col items-center justify-center min-w-[72px] h-12 text-on-surface-variant hover:text-on-surface transition-colors" data-path="registro" href="#"><span class="material-symbols-outlined text-[24px]">qr_code_scanner</span><span class="font-label-sm text-label-sm mt-0.5">Registro</span></a><a class="flex flex-col items-center justify-center min-w-[72px] h-12 text-on-surface-variant hover:text-on-surface transition-colors" data-path="reportes-comite" href="#"><span class="material-symbols-outlined text-[24px]">bar_chart</span><span class="font-label-sm text-label-sm mt-0.5">Reportes</span></a></div></nav></body></html>

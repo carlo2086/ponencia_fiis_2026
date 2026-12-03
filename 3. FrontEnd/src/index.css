@@ -1,0 +1,134 @@
+﻿@import '@fontsource-variable/inter';
+@import '@fontsource-variable/plus-jakarta-sans';
+@import 'tailwindcss';
+
+/* Tokens del sistema «Academic Conclave» (4. Prototipado/academic_conclave/DESIGN.md). */
+@theme {
+  --font-sans: 'Inter Variable', ui-sans-serif, system-ui, sans-serif;
+  --font-display: 'Plus Jakarta Sans Variable', 'Inter Variable', ui-sans-serif, sans-serif;
+
+  --color-surface: #f8f9ff;
+  --color-surface-container-lowest: #ffffff;
+  --color-surface-container-low: #eff4ff;
+  --color-surface-container: #e6eeff;
+  --color-surface-container-high: #dce9ff;
+  --color-surface-container-highest: #d5e3fc;
+  --color-surface-variant: #d5e3fc;
+  --color-on-surface: #0d1c2e;
+  --color-on-surface-variant: #434750;
+  --color-outline: #747781;
+  --color-outline-variant: #c4c6d2;
+  --color-borde: #e2e8f0;
+
+  --color-primary: #002353;
+  --color-primary-container: #0f3876;
+  --color-primary-hover: #0b2550;
+  --color-on-primary: #ffffff;
+  --color-on-primary-container: #84a4e8;
+  --color-primary-fixed: #d8e2ff;
+
+  --color-secondary: #904d00;
+  --color-secondary-container: #fe932c;
+  --color-on-secondary-container: #663500;
+  --color-secondary-fixed: #ffdcc3;
+  --color-ambar: #d97706;
+
+  --color-tertiary-container: #004419;
+  --color-exito: #16a34a;
+  --color-exito-fondo: #dcfce7;
+  --color-exito-texto: #166534;
+  --color-exito-borde: #86efac;
+
+  --color-error: #ba1a1a;
+  --color-error-fondo: #fee2e2;
+  --color-error-texto: #991b1b;
+  --color-error-borde: #fca5a5;
+
+  --color-aviso-fondo: #fef3c7;
+  --color-aviso-texto: #92400e;
+  --color-aviso-borde: #fcd34d;
+
+  --color-info: #0284c7;
+
+  --text-display: 2.5rem;
+  --text-display--line-height: 3rem;
+  --text-display--letter-spacing: -0.02em;
+  --text-display--font-weight: 700;
+  --text-headline: 1.5rem;
+  --text-headline--line-height: 2rem;
+  --text-headline--font-weight: 600;
+  --text-title: 1.125rem;
+  --text-title--line-height: 1.625rem;
+  --text-title--font-weight: 600;
+  --text-label: 0.6875rem;
+  --text-label--line-height: 0.875rem;
+  --text-label--letter-spacing: 0.04em;
+  --text-label--font-weight: 600;
+
+  --shadow-nivel2: 0px 4px 12px -2px rgba(15, 23, 42, 0.06), 0px 2px 4px -2px rgba(15, 23, 42, 0.04);
+  --shadow-nivel3: 0px 20px 25px -5px rgba(15, 23, 42, 0.1), 0px 8px 10px -6px rgba(15, 23, 42, 0.06);
+}
+
+@layer base {
+  html {
+    -webkit-text-size-adjust: 100%;
+    /* El encabezado es fijo: lo que recibe foco o se desplaza no debe quedar debajo. */
+    scroll-padding-top: 5rem;
+  }
+  body {
+    @apply bg-surface text-on-surface font-sans antialiased;
+  }
+  h1,
+  h2,
+  h3 {
+    @apply font-display;
+  }
+  :focus-visible {
+    outline: 2px solid var(--color-ambar);
+    outline-offset: 2px;
+  }
+}
+
+@layer components {
+  .tarjeta {
+    @apply bg-surface-container-lowest rounded-lg border border-borde;
+  }
+  .campo {
+    @apply w-full min-h-11 rounded border border-borde bg-surface-container-lowest px-3 text-on-surface transition-shadow outline-none;
+  }
+  .campo:focus {
+    @apply border-primary-container;
+    box-shadow: 0 0 0 3px rgba(15, 56, 118, 0.15);
+  }
+  .campo[aria-invalid='true'] {
+    @apply border-error;
+  }
+  .etiqueta {
+    @apply block text-sm font-medium text-on-surface mb-1;
+  }
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 rounded px-4 min-h-11 font-semibold text-sm transition-colors disabled:cursor-not-allowed disabled:opacity-60;
+  }
+  .btn-primario {
+    @apply bg-primary-container text-on-primary hover:bg-primary-hover;
+  }
+  .btn-secundario {
+    @apply border border-primary-container bg-surface-container-lowest text-primary-container hover:bg-slate-100;
+  }
+  .btn-acento {
+    @apply bg-ambar text-white hover:bg-secondary;
+  }
+  .btn-peligro {
+    @apply border border-red-600 bg-red-50 text-red-700 hover:bg-red-100;
+  }
+  .btn-fantasma {
+    @apply text-primary-container hover:bg-surface-container;
+  }
+  .chip {
+    @apply inline-flex items-center gap-1 rounded border px-2 py-0.5 text-label uppercase;
+  }
+  .num {
+    font-variant-numeric: tabular-nums;
+    font-feature-settings: 'tnum', 'cv05';
+  }
+}

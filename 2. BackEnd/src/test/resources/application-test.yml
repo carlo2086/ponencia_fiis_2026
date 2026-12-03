@@ -1,0 +1,17 @@
+# Perfil de pruebas: base de datos SEPARADA (se vacía en cada prueba). Credenciales desde .env.
+spring:
+  datasource:
+    url: ${DB_URL_TEST:jdbc:postgresql://localhost:5432/fiis_inscripciones_test}
+  flyway:
+    placeholders:
+      admin_usuario: organizador
+      # Hash Argon2id de la contraseña de PRUEBA "ClavePrueba-123" (no es una credencial real)
+      admin_hash: '$argon2id$v=19$m=16384,t=2,p=1$Xk6wURur2MstLeET4nQ5QA$CvYYwQa0Ki+KLy6bxu2wC1uTW8SQ/UmCbb8h/fLoMbU'
+server:
+  servlet:
+    session:
+      cookie:
+        secure: false
+app:
+  seguridad:
+    intentos-maximos: 3

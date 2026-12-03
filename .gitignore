@@ -1,0 +1,7 @@
+# Secretos y artefactos locales
+.env
+**/.env
+target/
+.idea/
+.vscode/
+*.log
